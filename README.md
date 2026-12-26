@@ -17,7 +17,7 @@ A learning portfolio documenting my DataCamp journey in data engineering.
 
 This repository brings together the projects and learning resources I am following as part of my preparation for DataCamp's Data Engineer Associate certification.
 
-My aim is to connect SQL practice with clear explanations: what question an analysis answers, how the query works, and what the results can — and cannot — tell us.
+My aim is to connect SQL practice with clear explanations: what question an analysis answers, how the query works, and what the results can and cannot tell us.
 
 > **Portfolio in development.** The projects below currently link to their DataCamp workspaces. SQL solutions, results and project write-ups have not yet been added to this repository. This page does not claim that the certification has been awarded.
 
