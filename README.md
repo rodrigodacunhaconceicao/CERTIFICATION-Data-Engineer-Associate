@@ -18,14 +18,14 @@ This repository brings together the projects and learning resources I am followi
 
 My aim is to connect SQL practice with clear explanations: what question an analysis answers, how the query works, and what the results can and cannot tell us.
 
-> **Portfolio in development.** The projects below currently link to their DataCamp workspaces. SQL solutions, results and project write-ups have not yet been added to this repository. This page does not claim that the certification has been awarded.
+> **Portfolio in development.** SQL solutions and project write-ups for the two projects below are available in this repository. Completion of these guided projects does not imply that the certification has been awarded.
 
 ## Project directory
 
-| Project | Environment | Workspace |
-| :--- | :--- | :--- |
-| **Analyzing Students' Mental Health** | SQL | [Open on DataCamp ↗](https://app.datacamp.com/learn/projects/analyzing_students_mental_health/guided/SQL) |
-| **Exploring London's Travel Network** | Snowflake | [Open on DataCamp ↗](https://app.datacamp.com/learn/projects/exploring_londons_travel_network/guided/Snowflake) |
+| Project | Environment | Code and write-up | Workspace |
+| :--- | :--- | :--- | :--- |
+| **Analyzing Students' Mental Health** | PostgreSQL | [View project](projects/students-mental-health/) | [Open on DataCamp ↗](https://app.datacamp.com/learn/projects/analyzing_students_mental_health/guided/SQL) |
+| **Exploring London's Travel Network** | Snowflake | [View project](projects/london-travel-network/) | [Open on DataCamp ↗](https://app.datacamp.com/learn/projects/exploring_londons_travel_network/guided/Snowflake) |
 
 *DataCamp links may require an account or access to the relevant learning content.*
 
